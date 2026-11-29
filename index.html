@@ -218,13 +218,6 @@
             color: var(--text-dark);
         }
 
-        .services-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 30px;
-        }
-
         /* --- БЛОК 4: ПОЧЕМУ ВЫБИРАЮТ --- */
         .why-us-grid {
             display: grid;
@@ -299,8 +292,8 @@
             padding: 5px;
             border-radius: 10px;
             margin-bottom: 10px;
-            /* Имитация QR-кода */
-            background-image: url('https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=MAX');
+            /* QR-код ведет на ссылку из задания */
+            background-image: url('https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://max.ru/join/1w8gduxxO9LUrPAXJWZPyQQJY5TsmYP35LCeUjUM4fo');
             background-size: cover;
         }
 
@@ -393,7 +386,8 @@
             <div class="logo-subtitle">Салон красоты для всей семьи</div>
             <div class="logo-script">Красота. Забота. Гармония.<br>рядом с вами ♥</div>
             <div class="hero-btn-wrapper">
-                <a href="#contacts" class="btn">Записаться <i class="fas fa-chevron-right"></i></a>
+                <!-- Кнопка "Записаться" в начале -->
+                <a href="https://max.ru/join/1w8gduxxO9LUrPAXJWZPyQQJY5TsmYP35LCeUjUM4fo" target="_blank" class="btn">Записаться <i class="fas fa-chevron-right"></i></a>
             </div>
         </div>
         <div class="hero-image"></div>
@@ -406,7 +400,7 @@
             <div>
                 <h2>Детская<br>студия красоты</h2>
                 <p>Стрижки, маникюр<br>и педикюр для детей</p>
-                <a href="#" class="btn" style="font-size: 13px; padding: 10px 20px;">Узнать больше <i class="fas fa-chevron-right"></i></a>
+                <!-- Кнопка удалена -->
             </div>
             <div class="kids-image"></div>
         </section>
@@ -438,11 +432,7 @@
                     <p>Массаж<br>и релакс</p>
                 </div>
             </div>
-
-            <div class="services-footer">
-                <div></div> <!-- Пустой блок для выравнивания -->
-                <a href="#" class="btn" style="background: #fff; color: var(--gold); border: 1px solid var(--gold);">Все услуги <i class="fas fa-chevron-right"></i></a>
-            </div>
+            <!-- Кнопка "Все услуги" удалена -->
         </section>
     </div>
 
@@ -484,7 +474,8 @@
                         <p><i class="far fa-clock"></i> Ежедневно с 9:00 до 21:00</p>
                     </div>
                     <br>
-                    <a href="#" class="btn">Записаться онлайн <i class="fas fa-chevron-right"></i></a>
+                    <!-- Кнопка "Записаться" в конце -->
+                    <a href="https://max.ru/join/1w8gduxxO9LUrPAXJWZPyQQJY5TsmYP35LCeUjUM4fo" target="_blank" class="btn">Записаться <i class="fas fa-chevron-right"></i></a>
                 </div>
                 
                 <div class="qr-section">
